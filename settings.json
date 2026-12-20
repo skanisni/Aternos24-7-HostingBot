@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "GuildSMPV1.aternos.me",
+    "port": 26449,
     "version": "",
     "try-creative": false
   },
@@ -73,7 +73,7 @@
   },
   "discord": {
     "enabled": false,
-    "webhookUrl": "YOUR_DISCORD_WEBHOOK_URL_HERE",
+    "webhookUrl": "https://discord.com/api/webhooks/1584292746330378350/mFcTbQn6IrazyQHfPKqYNkPwW7ipqt6F6_y0PIb1oMYtCrH64lPxCjLQHCsCT-0F9exJ",
     "events": {
       "connect": true,
       "disconnect": true,
