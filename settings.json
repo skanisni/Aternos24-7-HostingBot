@@ -1,14 +1,14 @@
 {
-  "name": "AFK Bot",
+  "name": "Ｅｚｒａ メ",
   "bot-account": {
-    "username": "YourBotUsername",
+    "username": "Ｅｚｒａ メ",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
-    "version": "",
+    "ip": "GuildSMPV1.aternos.me",
+    "port": 26449,
+    "version": "1.21.11",
     "try-creative": false
   },
   "position": {
